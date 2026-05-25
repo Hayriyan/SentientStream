@@ -1,0 +1,38 @@
+[project]
+name = "sentient-stream"
+version = "0.1.0"
+description = "Multimodal affective AI pipeline for audio, facial video, cross-attention fusion, and real-time emotion reasoning."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "fastapi>=0.111.0",
+  "librosa>=0.10.2",
+  "numpy>=1.26.0",
+  "opencv-python>=4.9.0.80",
+  "pillow>=10.3.0",
+  "pydantic>=2.7.0",
+  "python-multipart>=0.0.9",
+  "soundfile>=0.12.1",
+  "torch>=2.3.0",
+  "torchaudio>=2.3.0",
+  "torchvision>=0.18.0",
+  "tqdm>=4.66.0",
+  "uvicorn>=0.30.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.2.0",
+  "ruff>=0.4.0",
+]
+tracking = [
+  "tensorboard>=2.16.0",
+  "wandb>=0.17.0",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
